@@ -1,0 +1,15 @@
+titulo = "Evaluación N°1 Programación y Redes Virtualizadas"
+
+integrantes = [
+    {"rol": "Integrante 1", "nombre": "Bastian Alvarez"},
+    {"rol": "Integrante 2", "nombre": "Benjamin Ortiz"}
+]
+
+print("-" * 50)
+print(titulo)
+print("-" * 50)
+
+for integrante in integrantes:
+    print(f"{integrante['rol']}: {integrante['nombre']}")
+    
+print("-" * 50
